@@ -1,0 +1,40 @@
+.footer-minimal {
+  background-color: #fffbe3; /* Fondo blanco para que no pese visualmente */
+  border-top: 1px solid #eeeeee; /* Una línea muy fina para separar */
+  padding: 15px 5%;
+  margin-top: 2rem;
+}
+
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.footer-brand {
+  font-weight: bold;
+  color: #e67e22;
+  font-size: 0.9rem;
+}
+
+.footer-links-tiny {
+  display: flex;
+  gap: 20px;
+}
+
+.footer-links-tiny a {
+  text-decoration: none;
+  color: #888;
+  font-size: 0.85rem;
+}
+
+.footer-links-tiny a:hover {
+  color: #e67e22;
+}
+
+.footer-copy {
+  color: #bbb;
+  font-size: 0.8rem;
+}
